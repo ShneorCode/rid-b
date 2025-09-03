@@ -1,0 +1,12 @@
+{
+  "name": "riddle-game-client",
+  "version": "1.0.0",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
